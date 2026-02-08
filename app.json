@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Knightfall March",
+    "slug": "knightfall-march",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "sdkVersion": "50.0.0",
+    "platforms": ["ios", "android", "web"],
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"]
+  }
+}
