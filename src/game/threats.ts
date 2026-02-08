@@ -1,0 +1,111 @@
+import { Threat } from './types';
+
+export const threats: Threat[] = [
+  {
+    id: 'rusted-snares',
+    name: 'Rusted Snares',
+    difficulty: 7,
+    description: 'Hidden wire traps catch at your boots.',
+    onFail: { type: 'staminaLoss', value: 2 },
+  },
+  {
+    id: 'gloom-hounds',
+    name: 'Gloom Hounds',
+    difficulty: 8,
+    description: 'Pale hounds bay through the mist.',
+    onFail: { type: 'extraHealthLoss', value: 1 },
+  },
+  {
+    id: 'shattered-bridge',
+    name: 'Shattered Bridge',
+    difficulty: 9,
+    description: 'A half-collapsed span groans over the chasm.',
+    onFail: { type: 'staminaLoss', value: 1 },
+  },
+  {
+    id: 'whispering-ruins',
+    name: 'Whispering Ruins',
+    difficulty: 7,
+    description: 'Voices lure you toward crumbling stones.',
+    onFail: { type: 'nextNodeDifficultyPlus', value: 2 },
+  },
+  {
+    id: 'bandit-ambush',
+    name: 'Bandit Ambush',
+    difficulty: 10,
+    description: 'Cutthroats descend from the ridge.',
+    onFail: { type: 'extraHealthLoss', value: 1 },
+  },
+  {
+    id: 'ashen-winds',
+    name: 'Ashen Winds',
+    difficulty: 8,
+    description: 'Hot ash blinds and scorches exposed skin.',
+    onFail: { type: 'staminaLoss', value: 2 },
+  },
+  {
+    id: 'sinking-bog',
+    name: 'Sinking Bog',
+    difficulty: 9,
+    description: 'The earth swallows each weary step.',
+    onFail: { type: 'nextNodeDifficultyPlus', value: 1 },
+  },
+  {
+    id: 'gravewardens',
+    name: 'Gravewardens',
+    difficulty: 11,
+    description: 'Undead sentries bar the road.',
+    onFail: { type: 'extraHealthLoss', value: 1 },
+  },
+  {
+    id: 'stormcallers',
+    name: 'Stormcallers',
+    difficulty: 10,
+    description: 'Lightning cultists crackle with power.',
+    onFail: { type: 'rerollPenalty' },
+  },
+  {
+    id: 'cinder-knights',
+    name: 'Cinder Knights',
+    difficulty: 11,
+    description: 'Ash-armored riders clash with you.',
+    onFail: { type: 'staminaLoss', value: 3 },
+  },
+  {
+    id: 'flooded-tunnel',
+    name: 'Flooded Tunnel',
+    difficulty: 8,
+    description: 'Cold water churns in the underground.',
+    onFail: { type: 'rerollPenalty' },
+  },
+  {
+    id: 'glass-harvesters',
+    name: 'Glass Harvesters',
+    difficulty: 12,
+    description: 'Shard-wielding raiders encircle you.',
+    onFail: { type: 'extraHealthLoss', value: 2 },
+  },
+  {
+    id: 'iron-wyrms',
+    name: 'Iron Wyrms',
+    difficulty: 12,
+    description: 'Metal serpents grind through the soil.',
+    onFail: { type: 'nextNodeDifficultyPlus', value: 2 },
+  },
+  {
+    id: 'thorn-priory',
+    name: 'Thorn Priory',
+    difficulty: 9,
+    description: 'Thorned vines close in around the path.',
+    onFail: { type: 'staminaLoss', value: 2 },
+  },
+];
+
+export const bossThreat: Threat = {
+  id: 'fallen-champion',
+  name: 'The Fallen Champion',
+  difficulty: 13,
+  description: 'A towering knight of ruin blocks the final pass.',
+  onFail: { type: 'extraHealthLoss', value: 1 },
+  isBoss: true,
+};
